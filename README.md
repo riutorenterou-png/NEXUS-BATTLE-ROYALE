@@ -1,0 +1,2 @@
+# NEXUS-BATTLE-ROYALE
+Prototipo Android de NEXUS BATTLE ROYALE.
